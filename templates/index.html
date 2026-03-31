@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Machine Translator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AI Machine Translation System</h1>
+    <p class="subtitle">English → Spanish Translator using NLP</p>
+
+    <form method="POST" class="card">
+        
+        <label>Enter English Sentence</label>
+        <textarea name="text" placeholder="Type your sentence here..."></textarea>
+
+        <button type="submit">Translate</button>
+
+        {% if translation %}
+        <div class="result">
+            <h3>Translated Sentence</h3>
+            <p>{{ translation }}</p>
+        </div>
+        {% endif %}
+
+    </form>
+
+</div>
+
+</body>
+</html>
